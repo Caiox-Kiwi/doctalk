@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DocTalk</title>
+  <link rel="stylesheet" href="/static/estilo.css" />
+</head>
+<body>
+  <aside class="lateral">
+    <h1>💬 DocTalk</h1>
+    <label class="upload" id="upload">
+      <input type="file" accept="application/pdf" id="arquivo" hidden />
+      <strong>+ Enviar PDF</strong>
+      <span>ou arraste o arquivo aqui</span>
+    </label>
+    <p class="aviso" id="aviso-upload"></p>
+    <h2>Seus documentos</h2>
+    <ul id="documentos" class="documentos"></ul>
+    <p class="modo" id="modo"></p>
+  </aside>
+
+  <main class="chat">
+    <header class="chat__topo" id="titulo">Escolha ou envie um documento</header>
+    <div class="mensagens" id="mensagens">
+      <div class="boas-vindas">
+        <h2>Converse com seus PDFs</h2>
+        <p>Envie um contrato, um artigo, uma apostila ou um edital e faça perguntas. As respostas citam a página de onde a informação saiu.</p>
+      </div>
+    </div>
+    <form class="entrada" id="form-pergunta">
+      <textarea id="pergunta" rows="1" placeholder="Pergunte algo sobre o documento…" disabled></textarea>
+      <button id="btn-enviar" disabled>Enviar</button>
+    </form>
+  </main>
+
+  <aside class="fonte" id="painel-fonte" hidden>
+    <header><strong id="fonte-titulo"></strong><button id="fechar-fonte" aria-label="Fechar">✕</button></header>
+    <p id="fonte-texto"></p>
+  </aside>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
