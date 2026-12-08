@@ -32,7 +32,7 @@ def gerador_padrao() -> Gerador:
     if not chave:
         return GeradorSemIA()
     return GeradorIA(chave, os.getenv("IA_BASE_URL", "https://api.groq.com/openai/v1"),
-                     os.getenv("IA_MODELO", "llama-3.3-70b-versatile"))
+                     os.getenv("IA_MODELO", "openai/gpt-oss-120b"))
 
 
 def criar_app(biblioteca: Biblioteca | None = None, gerador: Gerador | None = None) -> FastAPI:
